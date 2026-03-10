@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>A2S INPT – Junior Entreprise</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+/* ================= GLOBAL ================= */
+html { scroll-behavior: smooth; }
+body { font-family: sans-serif; margin: 0; }
+
+/* ================= NAVBAR ================= */
+.navbar { background-color: transparent; transition: background-color 0.4s ease; }
+.navbar-scroll { background-color: #0d6efd !important; }
+
+/* ================= HERO ================= */
+.hero {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    transition: background-image 0.5s ease-in-out;
+}
+.hero h1 { letter-spacing: 2px; }
+
+/* ================= CARDS ================= */
+.card { transition: transform 0.3s, box-shadow 0.3s; cursor: pointer; }
+.card:hover { transform: scale(1.05); box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.2); }
+.enlarge-card { transform: scale(1.1); }
+
+/* ================= BACK TO TOP ================= */
+#backToTop {
+    display:none;
+    position:fixed;
+    bottom:40px;
+    right:40px;
+    border-radius:50%;
+    padding:12px 16px;
+    font-size:20px;
+    z-index: 999;
+}
+#backToTop:hover { transform: scale(1.1); }
+
+/* ================= TEAM ================= */
+#team .card.border-primary { border: 2px solid #0d6efd !important; }
+
+/* ================= HEADINGS ================= */
+h2 { color: #0d6efd; }
+
+/* ================= SCROLL LOCK OVERLAY ================= */
+#scrollLockOverlay {
+    display:none;
+    position:fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.85);
+    color:white;
+    z-index:9999;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+</style>
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= --> 
+<nav class="navbar navbar-expand-md navbar-dark fixed-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">A2S INPT</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#Accueil">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">Qui sommes-nous</a></li>
+                <li class="nav-item"><a class="nav-link" href="#events">Évènements</a></li>
+                <li class="nav-item"><a class="nav-link" href="#team">Équipe</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="Accueil" class="hero d-flex align-items-center text-white text-center">
+    <div class="container">
+        <h1 class="display-1 fw-bold">A2S</h1>
+        <p class="lead fs-3 mb-3" style="opacity:0.9;">Junior Entreprise de l'INPT</p>
+        <p class="mx-auto col-md-8 fs-5" style="opacity:0.85;">
+            A2S accompagne ses étudiants dans le développement de leurs compétences techniques, managériales et professionnelles.
+        </p>
+        <div class="mt-4">
+            <a href="joinUs.html" class="btn btn-primary btn-lg px-4 me-3 shadow" style="border-radius:30px;">Rejoindre A2S</a>
+            <a href="#about" class="btn btn-outline-light btn-lg px-4" style="border-radius:30px;">Découvrir plus</a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= QUI SOMMES-NOUS ================= -->
+<section id="about" class="py-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Qui Sommes-nous ?</h2>
+        <div class="row align-items-center">
+            <div class="col-md-5 text-center">
+                <img src="../asserts/Screenshot 2026-02-25 112659.png" class="img-fluid rounded shadow-sm">
+            </div>
+            <div class="col-md-7 mt-4 mt-md-0">
+                <p class="lead">A2S est la Junior-Entreprise de l’Institut National des Postes et Télécommunications, reconnue pour son excellence en technologies et innovation.</p>
+                <p>Grâce à un encadrement professionnel et une logistique moderne, nous offrons des services de haute qualité dans le développement, des réseaux et des nouvelles technologies.</p>
+                <p class="fw-bold text-primary fs-4">#TrustTomorrowsEngineers 💪</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= EVENTS ================= -->
+<section id="events" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Évènements</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="../asserts/Screenshot 2026-02-27 215200.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Bootcamps</h4>
+                        <p class="card-text">Sessions intensives guidées par des experts pour développer les compétences techniques et managériales.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="../asserts/Screenshot 2026-02-27 220925.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Mentoring</h4>
+                        <p class="card-text">Un pont entre les lauréats et les étudiants pour partager conseils, retour d’expérience et accompagnement.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="../asserts/Screenshot 2026-02-27 221639.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">CNJEM</h4>
+                        <p class="card-text">Le plus grand rassemblement des Junior-Entreprises marocaines autour de l’innovation et de l’entrepreneuriat.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section id="team" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">Équipe de travail</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="../asserts/Screenshot 2026-03-03 114125.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Président: YOUSSEF HADDADI</h4>
+                        <a href="#" class="btn btn-outline-dark btn-sm mt-3" data-bs-toggle="tooltip" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <button class="btn btn-danger btn-sm mt-2 delete-btn">Supprimer</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="../asserts/Screenshot 2026-03-03 114042.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Secrétaire: SALWA SELLAM</h4>
+                        <a href="#" class="btn btn-outline-dark btn-sm mt-3" data-bs-toggle="tooltip" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <button class="btn btn-danger btn-sm mt-2 delete-btn">Supprimer</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="../asserts/Screenshot 2026-03-03 114108.png" class="card-img-top">
+                    <div class="card-body text-center">
+                        <h4 class="card-title">Trésorière: HAFSA SAJIA</h4>
+                        <a href="#" class="btn btn-outline-dark btn-sm mt-3" data-bs-toggle="tooltip" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <button class="btn btn-danger btn-sm mt-2 delete-btn">Supprimer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="Contact" class="py-5 text-center">
+    <div class="container">
+        <h2 class="fw-bold mb-5">Contact</h2>
+        <h4 class="fw-light"><a href="tel:+212602721215" class="text-decoration-none text-dark">+212 602721215</a></h4>
+        <h4 class="fw-light mb-4"><a href="tel:+212654928299" class="text-decoration-none text-dark">+212 654928299</a></h4>
+
+        <div class="row justify-content-center mb-4">
+            <div class="col-md-4 d-flex justify-content-center align-items-center gap-2">
+                <i class="bi bi-envelope fs-4"></i> 
+                <a href="mailto:a2s.bureau@gmail.com" class="text-dark">a2s.bureau@gmail.com</a>
+            </div>
+            <div class="col-md-4 d-flex justify-content-center align-items-center gap-2">
+                <i class="bi bi-geo-alt fs-4"></i> 
+                <a href="#" class="text-dark">Av. Allal Al Fassi, Rabat</a>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ================= MAP + FORM ================= -->
+<section class="py-5" style="background-color:#eef1f6;">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+
+      <!-- Carte -->
+      <div class="col-lg-7">
+        <h2 class="fw-bold mb-4">A2S Junior Entreprise</h2>
+        <div class="ratio ratio-16x9 shadow-sm rounded overflow-hidden">
+          <iframe 
+            src="https://www.google.com/maps?q=Institut+National+des+Postes+et+Telecommunications,+Rabat&output=embed" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Formulaire de contact -->
+      <div class="col-lg-5">
+        <div class="card shadow-sm border-0 p-4 rounded-4">
+          <h3 class="text-center fw-bold mb-4">Contactez-Nous</h3>
+          <form id="contactForm">
+            <div class="mb-3">
+              <label for="name" class="form-label">Nom :</label>
+              <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email :</label>
+              <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="subject" class="form-label">Sujet :</label>
+              <input type="text" class="form-control" id="subject" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message :</label>
+              <textarea class="form-control" id="message" rows="5" required></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn btn-success px-4">Envoyer</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ================= SCROLL LOCK OVERLAY ================= -->
+<div id="scrollLockOverlay">
+    <div>
+        <h2>🔒 Attention</h2>
+        <p>Vous devez cliquer sur le bouton pour continuer.</p>
+        <button id="removeLockBtn" class="btn btn-danger mt-3">Continuer</button>
+    </div>
+</div>
+
+<!-- ================= BACK TO TOP ================= -->
+<button id="backToTop" title="Back to Top" class="btn btn-primary">
+    <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- ================= FOOTER ================= -->
+<footer class="text-white text-center py-3" style="background-color:#1c1f23;">
+    <div class="container">
+        <p class="mb-0 fw-semibold">© 2025-2026 A2S</p>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+$(document).ready(function () {
+
+    // ================= SCROLL LOCK =================
+    let lockShown = false;
+    $(window).on("scroll", function () {
+        if ($(this).scrollTop() > 100 && !lockShown) {
+            $("#scrollLockOverlay").fadeIn(600);
+            lockShown = true;
+        }
+    });
+    $(document).on("click", "#removeLockBtn", function () {
+        $("#scrollLockOverlay").fadeOut(600);
+    });
+
+    // ================= BADGE HERO =================
+    $("#Accueil h1").append(" <span class='badge bg-warning text-dark'>2026</span>");
+    $(".hero h1").hide().fadeIn(1500);
+
+    // ================= TOOLTIP =================
+    $('[data-bs-toggle="tooltip"]').tooltip();
+
+    // ================= HERO BACKGROUND SLIDER =================
+    let images = ["../asserts/inpt.jpeg","../asserts/inpt2.jpeg"];
+    let index = 0;
+    function changeBackground() {
+        index = (index + 1) % images.length;
+        $(".hero").fadeOut(500,function(){
+            $(this).css("background-image","linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('"+images[index]+"')");
+            $(this).fadeIn(1000);
+        });
+    }
+    $(".hero").css("background-image","linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('"+images[0]+"')");
+    setInterval(changeBackground,5000);
+
+    // ================= NAVBAR & BACK TO TOP =================
+    $(window).scroll(function(){
+        if($(this).scrollTop()>50) $(".navbar").addClass("navbar-scroll");
+        else $(".navbar").removeClass("navbar-scroll");
+
+        if($(this).scrollTop()>300) $("#backToTop").fadeIn();
+        else $("#backToTop").fadeOut();
+    });
+    $("#backToTop").click(function(){ $("html,body").animate({scrollTop:0},600); });
+
+    // ================= CARDS HOVER =================
+    $(".card").hover(
+        function(){ $(this).stop().animate({ marginTop:"-10px" },200); },
+        function(){ $(this).stop().animate({ marginTop:"0px" },200); }
+    );
+
+    // ================= TEAM CLICK HIGHLIGHT =================
+    $("#team .card").on("click", function() {
+        $("#team .card").removeClass("border-primary");
+        $(this).addClass("border-primary").find(".card-title").css("color","#0d6efd");
+    });
+
+    // ================= DELETE MEMBER =================
+    $(".delete-btn").click(function(){
+        var name = $(this).siblings("h4").text();
+        if(name.includes("YOUSSEF HADDADI")) alert("Impossible de supprimer le leader !");
+        else $(this).closest(".col-md-4").remove();
+    });
+
+});
+</script>
+
+</body>
+</html>
